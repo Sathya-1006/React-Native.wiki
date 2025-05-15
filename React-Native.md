@@ -1,10 +1,10 @@
-#Pre-requisites:
+# Pre-requisites:
 
 1) VS code
 2) Expo go - in mobile phone
 3) Node.js
 
-#Steps:
+# Steps:
 
 1) Create an empty folder-> Native
 
