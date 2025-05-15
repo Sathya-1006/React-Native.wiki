@@ -59,28 +59,30 @@ export default function App(){
 
 `text.js`
 
-`// App.js`
+`// App.js
 
-`import React from 'react';`
-`import { View, Text, StyleSheet } from 'react-native';`
+import React from 'react';
 
-`export default function Disp() {`
-  `return (`
-    `<View style={styles.container}>`
-      `<Text style={styles.text}>Hello, this is printed text!</Text>`
-    `</View>`
-  `);`
-`}`
+import { View, Text, StyleSheet } from 'react-native';
 
-`const styles = StyleSheet.create({`
-  `container: {`
-    `flex: 1,`
-    `justifyContent: 'center', // center vertically`
-    `alignItems: 'center',     // center horizontally`
-    `backgroundColor: '#f0f0f0',`
-  `},`
-  `text: {`
-    `fontSize: 24,`
-    `color: '#333',`
-  `},`
-`});`
+
+export default function Disp() {
+  return (
+    <View style={styles.container}>
+      <Text style={styles.text}>Hello, this is printed text!</Text>
+    </View>
+  );
+}
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    justifyContent: 'center', // center vertically
+    alignItems: 'center',     // center horizontally
+    backgroundColor: '#f0f0f0',
+  },
+  text: {
+    fontSize: 24,
+    color: '#333',
+  },
+});`
