@@ -45,8 +45,17 @@ assets/ => img, fonts vdos will be stored
 -> Inside that create a file `text.js`
 
 `App.js`
-`import React from "react";
+import React from "react";
 import Disp from "./Component/text";
+
+export default function App(){
+  return(
+    <view>
+<Disp />
+<Disp />
+    </view>
+  )
+}
 
 export default function App(){
   return(
