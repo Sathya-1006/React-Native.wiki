@@ -1,7 +1,9 @@
-Pre-requisites:
+**# Pre-requisites:**
 1) VS code
 2) Expo go - in mobile phone
 3) Node.js
+
+**# Steps:**
 
 1) Create an empty folder-> Native
 
@@ -19,3 +21,7 @@ Pre-requisites:
 7)`npm run web` => QR code will be created.
 
 8) Scan the QR code in the "EXPO GO" app in mobile phone.
+
+File structure:
+.expo => to run the app in mobile
+assets/ => img, fonts vdos will be stored
