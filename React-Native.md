@@ -3,6 +3,7 @@
 1) VS code
 2) Expo go - in mobile phone
 3) Node.js
+4) Open powershell => `Set ExecutionPolicy --Unrestricted`
 
 # Steps:
 
