@@ -1,3 +1,8 @@
+Pre-requisites:
+1) VS code
+2) Expo go - in mobile phone
+3) Node.js
+
 1) Create an empty folder-> Native
 
 2) Open VS code => Open folder
@@ -7,3 +12,10 @@
 4)Command
   `npx create-expo-app MyApp --template blank`  => Creates a react native app with blank template
 
+5) `cd MyApp`
+
+6)`npx expo install react-dom react-native-web @expo/metro-runtime`
+
+7)`npm run web` => QR code will be created.
+
+8) Scan the QR code in the "EXPO GO" app in mobile phone.
