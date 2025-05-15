@@ -39,3 +39,49 @@ assets/ => img, fonts vdos will be stored
 `npm run Android` =>Bundles android related packages
 
 `npm run ios ` =>Bundles ios related packages
+
+
+10)Create a folder Components
+-> Inside that create a file `text.js`
+
+`App.js`
+`import React from "react";
+import Disp from "./Component/text";
+
+export default function App(){
+  return(
+    <view>
+<Disp />
+<Disp />
+    </view>
+  )
+}`
+
+`text.js`
+
+`// App.js
+
+import React from 'react';
+import { View, Text, StyleSheet } from 'react-native';
+
+export default function Disp() {
+  return (
+    <View style={styles.container}>
+      <Text style={styles.text}>Hello, this is printed text!</Text>
+    </View>
+  );
+}
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    justifyContent: 'center', // center vertically
+    alignItems: 'center',     // center horizontally
+    backgroundColor: '#f0f0f0',
+  },
+  text: {
+    fontSize: 24,
+    color: '#333',
+  },
+});
+`
