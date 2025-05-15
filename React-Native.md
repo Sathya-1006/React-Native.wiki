@@ -25,3 +25,16 @@
 File structure:
 .expo => to run the app in mobile
 assets/ => img, fonts vdos will be stored
+
+
+9) Commands to run the app:
+
+## QR will be common, Scanned and run in both Android & ios
+
+`npm start` => Can run on both android and ios
+
+`npm run web` => Bundles web based packages, can run on web
+
+`npm run Android` =>Bundles android related packages
+
+`npm run ios ` =>Bundles ios related packages
